@@ -159,6 +159,10 @@ npm run validate:layers
 node bin/pre-publish-gate.js
 ```
 
+## Documentação em Português
+
+- [Potencializando o Mega Brain](docs/POTENCIALIZANDO-O-MEGA-BRAIN.md) — Guia completo para maximizar o uso do sistema
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
